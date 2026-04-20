@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:joycon-mac}",
+            "name": "Debug JoyConMac",
+            "target": "JoyConMac",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug JoyConMac"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:joycon-mac}",
+            "name": "Release JoyConMac",
+            "target": "JoyConMac",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release JoyConMac"
+        }
+    ]
+}
